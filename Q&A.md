@@ -7,14 +7,14 @@
 ---  
 ### 【使用マイクの変更について】
 ---  
-使用マイクの変更は Chrome または Windows の設定で変更可能  
+使用マイクの変更は Chrome または Windows（Windows 10のみ） の設定で変更可能  
 ただし、アプリケーション単位の設定なので 全てのChromeのウィンドウが設定したマイクを使用することになる。  
   
 変更方法は下記のとおり  
 ### [Chromeの場合]  
 ![マイクの変更（Windowsの設定）](https://github.com/misaki01/SimpleMicRemote/blob/image/Wiki/Q&A/%E3%83%9E%E3%82%A4%E3%82%AF%E5%A4%89%E6%9B%B4_Chrome.gif)  
   
-### [Windowsの場合]  
+### [Windows（Windows 10のみ）の場合]  
 ![マイクの変更（Chromeの設定）](https://github.com/misaki01/SimpleMicRemote/blob/image/Wiki/Q&A/%E3%83%9E%E3%82%A4%E3%82%AF%E5%A4%89%E6%9B%B4_Windows.gif)  
   
 #### [一覧へ](#一覧)  
