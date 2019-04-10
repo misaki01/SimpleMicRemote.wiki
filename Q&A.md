@@ -1,6 +1,17 @@
 Welcome to the SimpleMicRemote wiki!
 Ｑ＆Ａ
+# TOC
+- [Windows標準の音声認識との違い](#installation)
+- [Usage](#usage)
+- [License](#license)
 
+# Installation
+...
+
+# Usage
+...
+
+# License
 ### 【Windows標準の音声認識との違い】
 ---  
 1. 音声認識エンジンがGoogle  
